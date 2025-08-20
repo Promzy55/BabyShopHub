@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "623800528674",
+    "project_id": "babyshophub-e7c32",
+    "storage_bucket": "babyshophub-e7c32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623800528674:android:5cb4121dfa2e77d924ff7b",
+        "android_client_info": {
+          "package_name": "com.omozuwa.babyshopapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA52MYF_4RL0yH-qFJ8DXlvSLzXabH7qEw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623800528674:android:38c588212dd78af724ff7b",
+        "android_client_info": {
+          "package_name": "com.omozuwa.babyshophub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA52MYF_4RL0yH-qFJ8DXlvSLzXabH7qEw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
